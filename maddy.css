@@ -61,7 +61,7 @@
   background-position:center !important;
 
   /* NORMAL STATE */
-  opacity:.35 !important; 
+  opacity:.50 !important; 
   filter: 
     brightness(0) 
     saturate(100%) 
@@ -75,7 +75,13 @@
 
 .maddy-icons a.micon:hover{
   opacity:1 !important;
-  filter: none !important; /* bruger den rene PNG-farve */
+  filter: 
+    brightness(0) 
+    saturate(100%) 
+    sepia(100%) 
+    hue-rotate(330deg) 
+    saturate(180%) 
+    brightness(90%) !important;
   transform: translateY(-5px) scale(1.08) !important;
 }
 
