@@ -61,10 +61,10 @@
 
 /* Icons */
 .maddy-icons a{
-  width:24px;
-  height:24px;
+  width:30px;
+  height:30px;
   display:block !important;
-  background-size:contain !important;
+  background-size: 100% !important;
   background-repeat:no-repeat !important;
   background-position:center !important;
   opacity:.6;
