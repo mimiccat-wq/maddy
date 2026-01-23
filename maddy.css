@@ -6,39 +6,47 @@
   width:360px !important;
   max-width:360px !important;
   margin:0 auto !important;
-  line-height:1;
-  text-align:center;
+  line-height:1 !important;
+  text-align:center !important;
+  display:block !important;
 }
 
-/* Navn */
-.maddy-name img{
+.maddy-name{
+  display:block !important;
+  text-align:center !important;
+}
+
+/* Force billedstørrelse (hvis skin fucker med img) */
+.maddy-name img.maddy-sigimg{
   width:320px !important;
   max-width:320px !important;
   height:auto !important;
   display:block !important;
   margin:0 auto !important;
+  border:0 !important;
 }
 
 /* Underline */
 .maddy-underline{
-  width:320px;
-  height:1px;
-  margin:2px auto 0;
+  width:320px !important;
+  max-width:320px !important;
+  height:1px !important;
+  margin:2px auto 0 !important;
   background:linear-gradient(
     90deg,
     rgba(255,255,255,0),
     rgba(255,255,255,.28),
     rgba(255,255,255,0)
-  );
+  ) !important;
 }
 
 /* Icon bar */
 .maddy-icons{
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:18px;
-  margin-top:6px;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:18px !important;
+  margin-top:6px !important;
 }
 
 /* Decorative lines */
@@ -53,12 +61,12 @@
 
 /* Icons */
 .maddy-icons a{
-  width:24px;              /* ca 25% større */
+  width:24px;
   height:24px;
-  display:block;
-  background-size:contain;
-  background-repeat:no-repeat;
-  background-position:center;
+  display:block !important;
+  background-size:contain !important;
+  background-repeat:no-repeat !important;
+  background-position:center !important;
   opacity:.6;
   transition:.2s;
 }
@@ -69,38 +77,12 @@
   transform: translateY(-1px);
 }
 
-/* =========================
-   ICON IMAGES (DINE LINKS)
-   ========================= */
-
-.maddy-icons .bee{
-  background-image:url("https://i.ibb.co/dTyjdSF/maddy.png");
-}
-
-.maddy-icons .adam{
-  background-image:url("https://i.ibb.co/7dny2XtP/adam.png");
-}
-
-.maddy-icons .andrew{
-  background-image:url("https://i.ibb.co/VWFCtS1y/andrew.png");
-}
-
-.maddy-icons .tracker{
-  background-image:url("https://i.ibb.co/2Yfsg8TJ/tracker.png");
-}
-
-.maddy-icons .home{
-  background-image:url("https://i.ibb.co/9m1MJFgr/homecrim.png");
-}
-
-.maddy-icons .ig{
-  background-image:url("https://i.ibb.co/Y49Wyygg/instagram.png");
-}
-
-.maddy-icons .tinder{
-  background-image:url("https://i.ibb.co/Y7b7MbQW/tinder.png");
-}
-
-.maddy-icons .snap{
-  background-image:url("https://i.ibb.co/tMS0VC8r/snapchat.png");
-}
+/* ICON IMAGES */
+.maddy-icons .bee{background-image:url("https://i.ibb.co/dTyjdSF/maddy.png");}
+.maddy-icons .adam{background-image:url("https://i.ibb.co/7dny2XtP/adam.png");}
+.maddy-icons .andrew{background-image:url("https://i.ibb.co/VWFCtS1y/andrew.png");}
+.maddy-icons .tracker{background-image:url("https://i.ibb.co/2Yfsg8TJ/tracker.png");}
+.maddy-icons .home{background-image:url("https://i.ibb.co/9m1MJFgr/homecrim.png");}
+.maddy-icons .ig{background-image:url("https://i.ibb.co/Y49Wyygg/instagram.png");}
+.maddy-icons .tinder{background-image:url("https://i.ibb.co/Y7b7MbQW/tinder.png");}
+.maddy-icons .snap{background-image:url("https://i.ibb.co/tMS0VC8r/snapchat.png");}
