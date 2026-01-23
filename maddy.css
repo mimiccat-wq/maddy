@@ -2,35 +2,39 @@
    MADDY SIGNATURE (FULL CSS)
    ========================= */
 
+.maddy-sig,
+.maddy-sig *{
+  box-sizing:border-box;
+}
+
 .maddy-sig{
-  width: 100%;
-  max-width: 360px;      /* gør den ikke mega på brede skins */
-  margin: 0 auto;
+  width: 360px !important;        /* hard stop */
+  max-width: 360px !important;
+  margin: 0 auto !important;
   line-height: 1;
+  display: block;
 }
 
 /* NAVN / UNDERSKRIFT */
 .maddy-name{
-  position: relative;
-  display: flex;
-  justify-content: center;
+  display:block;
+  text-align:center;
 }
 
-.maddy-name img{
-  display:block;
-  width: 100%;
-  max-width: 320px;      /* selve navnebilledet */
-  height:auto;
-  border:0;
-  margin: 0 auto;
+/* VIGTIGT: tving billedstørrelse (skins kan override img styling) */
+.maddy-name img.maddy-sigimg{
+  display:block !important;
+  width: 320px !important;        /* <- justér her hvis du vil mindre */
+  max-width: 320px !important;
+  height:auto !important;
+  border:0 !important;
+  margin: 0 auto !important;
 }
 
-/* Blød underline (Maddy-coded) */
-.maddy-name:after{
-  content:"";
-  display:block;
-  width: 100%;
-  max-width: 320px;
+/* Blød underline (matcher billedets bredde) */
+.maddy-underline{
+  width: 320px !important;        /* <- samme som billedet */
+  max-width: 320px !important;
   height: 2px;
   margin: 8px auto 0;
   background: linear-gradient(
@@ -42,23 +46,20 @@
 }
 
 /* =========================
-   ICON BAR
-   - bruger CSS mask (ingen inline SVG)
-   - grå -> hvid hover
+   ICON BAR (CSS mask)
    ========================= */
 
 .maddy-icons{
-  display:flex;
+  display:flex !important;
   align-items:center;
   justify-content:center;
   gap:18px;
   margin-top:10px;
 
   --maddy-icon: rgba(255,255,255,.50);
-  --maddy-hover: rgba(255,255,255,.95);  /* skift til #c88f73 hvis du vil have kobber */
+  --maddy-hover: rgba(255,255,255,.95); /* skift til #c88f73 for kobber-hover */
 }
 
-/* små linjer på siderne */
 .maddy-icons:before,
 .maddy-icons:after{
   content:"";
@@ -68,13 +69,11 @@
   background: rgba(255,255,255,.16);
 }
 
-/* Selve ikon-knapperne */
 .maddy-icons a.micon{
   width:20px;
   height:20px;
   display:block !important;
 
-  /* nogle skins nulstiller background på links */
   background-color: var(--maddy-icon) !important;
   background-image: none !important;
 
