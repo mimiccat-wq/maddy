@@ -1,5 +1,5 @@
 /* =========================
-   MADDY SIGNATURE (PNG ICONS)
+   MADDY SIGNATURE (PNG ICONS) - FIXED
    ========================= */
 
 .maddy-sig{
@@ -11,12 +11,6 @@
   display:block !important;
 }
 
-.maddy-name{
-  display:block !important;
-  text-align:center !important;
-}
-
-/* Force billedstørrelse (hvis skin fucker med img) */
 .maddy-name img.maddy-sigimg{
   width:320px !important;
   max-width:320px !important;
@@ -26,18 +20,12 @@
   border:0 !important;
 }
 
-/* Underline */
 .maddy-underline{
   width:320px !important;
   max-width:320px !important;
   height:1px !important;
   margin:2px auto 0 !important;
-  background:linear-gradient(
-    90deg,
-    rgba(255,255,255,0),
-    rgba(255,255,255,.28),
-    rgba(255,255,255,0)
-  ) !important;
+  background:linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.28), rgba(255,255,255,0)) !important;
 }
 
 /* Icon bar */
@@ -49,40 +37,46 @@
   margin-top:6px !important;
 }
 
-/* Decorative lines */
+/* Side-linjer */
 .maddy-icons:before,
 .maddy-icons:after{
   content:"";
-  display:block;
-  width:52px;
-  height:1px;
-  background:rgba(255,255,255,.14);
+  display:block !important;
+  width:52px !important;
+  height:1px !important;
+  background:rgba(255,255,255,.14) !important;
 }
 
-/* Icons */
-.maddy-icons a{
-  width:30px;
-  height:30px;
-  display:block !important;
-  background-size: 100% !important;
+/* VIGTIGT: target kun vores ikon-links */
+.maddy-icons a.micon{
+  display:inline-block !important;     /* <- slår skin-issues ihjel */
+  width:32px !important;              /* større */
+  height:32px !important;
+  background-size:100% !important;
   background-repeat:no-repeat !important;
   background-position:center !important;
-  opacity:.6;
-  transition:.2s;
+  opacity:.6 !important;
+  transition:opacity .2s ease, transform .2s ease, filter .2s ease !important;
+  text-decoration:none !important;
+  border:0 !important;
+  padding:0 !important;
+  margin:0 !important;
+  line-height:0 !important;           /* så text ikke påvirker box */
+  font-size:0 !important;             /* hvis skin regner “a” som text */
 }
 
-.maddy-icons a:hover{
-  opacity:1;
-  filter: sepia(1) saturate(2) hue-rotate(-10deg);
-  transform: translateY(-1px);
+.maddy-icons a.micon:hover{
+  opacity:1 !important;
+  filter: sepia(1) saturate(2) hue-rotate(-10deg) !important;
+  transform: translateY(-1px) !important;
 }
 
-/* ICON IMAGES */
-.maddy-icons .bee{background-image:url("https://i.ibb.co/dTyjdSF/maddy.png");}
-.maddy-icons .adam{background-image:url("https://i.ibb.co/7dny2XtP/adam.png");}
-.maddy-icons .andrew{background-image:url("https://i.ibb.co/VWFCtS1y/andrew.png");}
-.maddy-icons .tracker{background-image:url("https://i.ibb.co/2Yfsg8TJ/tracker.png");}
-.maddy-icons .home{background-image:url("https://i.ibb.co/9m1MJFgr/homecrim.png");}
-.maddy-icons .ig{background-image:url("https://i.ibb.co/Y49Wyygg/instagram.png");}
-.maddy-icons .tinder{background-image:url("https://i.ibb.co/Y7b7MbQW/tinder.png");}
-.maddy-icons .snap{background-image:url("https://i.ibb.co/tMS0VC8r/snapchat.png");}
+/* Icon images */
+.maddy-icons a.micon.bee{background-image:url("https://i.ibb.co/dTyjdSF/maddy.png") !important;}
+.maddy-icons a.micon.adam{background-image:url("https://i.ibb.co/7dny2XtP/adam.png") !important;}
+.maddy-icons a.micon.andrew{background-image:url("https://i.ibb.co/VWFCtS1y/andrew.png") !important;}
+.maddy-icons a.micon.tracker{background-image:url("https://i.ibb.co/2Yfsg8TJ/tracker.png") !important;}
+.maddy-icons a.micon.home{background-image:url("https://i.ibb.co/9m1MJFgr/homecrim.png") !important;}
+.maddy-icons a.micon.ig{background-image:url("https://i.ibb.co/Y49Wyygg/instagram.png") !important;}
+.maddy-icons a.micon.tinder{background-image:url("https://i.ibb.co/Y7b7MbQW/tinder.png") !important;}
+.maddy-icons a.micon.snap{background-image:url("https://i.ibb.co/tMS0VC8r/snapchat.png") !important;}
