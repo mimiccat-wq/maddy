@@ -1,0 +1,37 @@
+.maddy-sig{
+  width:520px;
+  margin:0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.maddy-sig .sigimg{
+  display:block;
+  width:100%;
+}
+
+.maddy-sig .iconbar{
+  display:flex;
+  justify-content:center;
+  gap:18px;
+  padding-top:10px;
+}
+
+.maddy-sig .iconbar a{
+  color:#b7b7b7;
+  width:26px;
+  height:26px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  transition:.2s;
+}
+
+.maddy-sig .iconbar a:hover{
+  color:#000;
+}
+
+.maddy-sig svg{
+  width:22px;
+  height:22px;
+  fill:currentColor;
+}
