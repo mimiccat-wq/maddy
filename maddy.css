@@ -72,7 +72,7 @@
 .maddy-icons a.micon:hover{
   opacity:1 !important;
   filter: sepia(1) saturate(2) hue-rotate(-10deg) !important;
-  transform: translateY(-1px) !important;
+  transform: translateY(-3px) !important;
 }
 
 /* Icon images */
