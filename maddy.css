@@ -16,7 +16,7 @@
   max-width:320px !important;
   height:auto !important;
   display:block !important;
-  margin:0 auto -6px !important;
+  margin:0 auto -10px !important;   /* trækker underline + icons op */
   border:0 !important;
 }
 
@@ -24,7 +24,7 @@
   width:320px !important;
   max-width:320px !important;
   height:1px !important;
-  margin:1px auto 0 !important;   /* endnu tættere */
+  margin:0 auto !important;         /* fjerner ekstra luft */
   background:linear-gradient(
     90deg,
     rgba(255,255,255,0),
@@ -33,13 +33,12 @@
   ) !important;
 }
 
-/* Icon bar */
 .maddy-icons{
   display:flex !important;
   align-items:center !important;
   justify-content:center !important;
-  gap:12px !important;            /* mindre afstand */
-  margin-top:-10px !important;      /* tættere på navnet */
+  gap:12px !important;
+  margin-top:-4px !important;       /* finjustering */
 }
 
 /* Side-linjer */
