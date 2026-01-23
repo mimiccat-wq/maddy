@@ -39,7 +39,7 @@
   align-items:center !important;
   justify-content:center !important;
   gap:12px !important;            /* mindre afstand */
-  margin-top:4px !important;      /* tættere på navnet */
+  margin-top:-10px !important;      /* tættere på navnet */
 }
 
 /* Side-linjer */
