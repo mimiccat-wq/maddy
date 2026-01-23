@@ -54,25 +54,29 @@
 /* Ikoner */
 .maddy-icons a.micon{
   display:inline-block !important;
-  width:25px !important;          /* <-- her er dine 25px */
+  width:25px !important;
   height:25px !important;
   background-size:100% !important;
   background-repeat:no-repeat !important;
   background-position:center !important;
-  opacity:.65 !important;
+
+  /* NORMAL STATE */
+  opacity:.35 !important; 
+  filter: 
+    brightness(0) 
+    saturate(100%) 
+    sepia(100%) 
+    hue-rotate(330deg) 
+    saturate(180%) 
+    brightness(90%) !important;
+
   transition:opacity .2s ease, transform .2s ease, filter .2s ease !important;
-  text-decoration:none !important;
-  border:0 !important;
-  padding:0 !important;
-  margin:0 !important;
-  line-height:0 !important;
-  font-size:0 !important;
 }
 
 .maddy-icons a.micon:hover{
   opacity:1 !important;
-  filter: sepia(1) saturate(2) hue-rotate(-10deg) !important;
-  transform: translateY(-5px) !important;
+  filter: none !important; /* bruger den rene PNG-farve */
+  transform: translateY(-5px) scale(1.08) !important;
 }
 
 /* Icon images */
