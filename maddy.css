@@ -274,14 +274,14 @@
   opacity:.75 !important;
 
   filter:
-    brightness(0)
-    saturate(100%)
-    invert(83%)
-    sepia(22%)
-    saturate(475%)
-    hue-rotate(349deg)
-    brightness(97%)
-    contrast(88%) !important;
+  brightness(0)
+  saturate(100%)
+  invert(38%)
+  sepia(25%)
+  saturate(1550%)
+  hue-rotate(308deg)
+  brightness(93%)
+  contrast(90%) !important;
 
   transition:
     opacity .2s ease,
