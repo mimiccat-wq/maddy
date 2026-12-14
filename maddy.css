@@ -114,66 +114,118 @@
 
 .maddy-sig.elara-sig{
   --elara-sig-gold:218,195,160;
+  --elara-sig-wine:173,105,120;
+
+  width:360px !important;
+  max-width:100% !important;
+  margin:0 auto !important;
+  padding:0 !important;
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:center !important;
+  gap:0 !important;
+  line-height:1 !important;
 }
 
 /* Signature image */
 
-.elara-sig .maddy-name img.maddy-sigimg{
-  width:320px !important;
-  max-width:100% !important;
-  margin:0 auto -12px !important;
+.maddy-sig.elara-sig .maddy-name{
+  width:100% !important;
+  margin:0 !important;
+  padding:0 !important;
+  line-height:0 !important;
 }
 
-/* Decorative divider */
+.maddy-sig.elara-sig .maddy-name img.maddy-sigimg{
+  display:block !important;
+  width:320px !important;
+  max-width:100% !important;
+  height:auto !important;
+  margin:0 auto !important;
+  padding:0 !important;
+  border:0 !important;
 
-.elara-sig .maddy-underline{
+  filter:
+    brightness(0)
+    saturate(100%)
+    invert(53%)
+    sepia(22%)
+    saturate(1050%)
+    hue-rotate(300deg)
+    brightness(100%)
+    contrast(90%) !important;
+}
+
+/* =========================
+   DECORATIVE DIVIDER
+   ========================= */
+
+.maddy-sig.elara-sig .maddy-underline{
   display:flex !important;
   align-items:center !important;
   justify-content:center !important;
-  gap:8px !important;
-  width:250px !important;
-  max-width:100% !important;
-  height:16px !important;
-  margin:0 auto 5px !important;
+
+  width:230px !important;
+  max-width:90% !important;
+  height:12px !important;
+  min-height:12px !important;
+
+  gap:9px !important;
+  margin:-8px auto 6px !important;
+  padding:0 !important;
   background:none !important;
+  line-height:0 !important;
+  flex-shrink:0 !important;
 }
 
-/* Divider lines */
+/* Tapered lines */
 
-.elara-sig .maddy-underline::before,
-.elara-sig .maddy-underline::after{
-  content:"";
-  display:block;
-  flex:1;
-  height:2px;
+.maddy-sig.elara-sig .maddy-underline::before,
+.maddy-sig.elara-sig .maddy-underline::after{
+  content:"" !important;
+  display:block !important;
+  flex:1 !important;
+  height:2px !important;
 }
 
-.elara-sig .maddy-underline::before{
+.maddy-sig.elara-sig .maddy-underline::before{
   background:linear-gradient(
     90deg,
     transparent,
     rgba(var(--elara-sig-gold),.95)
+  ) !important;
+
+  clip-path:polygon(
+    0 50%,
+    100% 0,
+    100% 100%
   );
-  clip-path:polygon(0 50%,100% 0,100% 100%);
 }
 
-.elara-sig .maddy-underline::after{
+.maddy-sig.elara-sig .maddy-underline::after{
   background:linear-gradient(
     90deg,
     rgba(var(--elara-sig-gold),.95),
     transparent
+  ) !important;
+
+  clip-path:polygon(
+    0 0,
+    100% 50%,
+    0 100%
   );
-  clip-path:polygon(0 0,100% 50%,0 100%);
 }
 
 /* Four-pointed star */
 
-.elara-sig .elara-sig-star{
-  display:block;
-  flex:0 0 13px;
-  width:13px;
-  height:13px;
-  background:rgb(var(--elara-sig-gold));
+.maddy-sig.elara-sig .elara-sig-star{
+  display:block !important;
+  flex:0 0 11px !important;
+  width:11px !important;
+  height:11px !important;
+
+  background:rgb(var(--elara-sig-gold)) !important;
+
   clip-path:polygon(
     50% 0%,
     65% 35%,
@@ -186,26 +238,40 @@
   );
 }
 
-/* Icon row */
+/* =========================
+   ICON ROW
+   ========================= */
 
-.elara-sig .maddy-icons{
-  gap:14px !important;
-  margin-top:0 !important;
+.maddy-sig.elara-sig .maddy-icons{
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:13px !important;
+
+  margin:0 auto !important;
+  padding:0 !important;
+  line-height:0 !important;
 }
 
 /* Remove original side lines */
 
-.elara-sig .maddy-icons::before,
-.elara-sig .maddy-icons::after{
+.maddy-sig.elara-sig .maddy-icons::before,
+.maddy-sig.elara-sig .maddy-icons::after{
   display:none !important;
+  content:none !important;
 }
 
 /* Champagne gold icons */
 
-.elara-sig .maddy-icons a.micon{
-  width:24px !important;
-  height:24px !important;
-  opacity:.65 !important;
+.maddy-sig.elara-sig .maddy-icons a.micon{
+  display:block !important;
+  width:23px !important;
+  height:23px !important;
+  flex:0 0 23px !important;
+
+  margin:0 !important;
+  padding:0 !important;
+  opacity:.75 !important;
 
   filter:
     brightness(0)
@@ -216,9 +282,14 @@
     hue-rotate(349deg)
     brightness(97%)
     contrast(88%) !important;
+
+  transition:
+    opacity .2s ease,
+    transform .2s ease,
+    filter .2s ease !important;
 }
 
-.elara-sig .maddy-icons a.micon:hover{
+.maddy-sig.elara-sig .maddy-icons a.micon:hover{
   opacity:1 !important;
 
   filter:
@@ -232,73 +303,6 @@
     contrast(88%) !important;
 
   transform:translateY(-4px) scale(1.08) !important;
-}
-
-/* =========================
-   ELARA — FINAL POLISH
-   ========================= */
-
-.maddy-sig.elara-sig{
-  --elara-sig-gold:218,195,160;
-  --elara-sig-wine:173,105,120;
-}
-
-/* Recolour handwritten signature */
-
-.elara-sig .maddy-name img.maddy-sigimg{
-  width:320px !important;
-  max-width:100% !important;
-  height:auto !important;
-  margin:0 auto -32px !important;
-
-  filter:
-    brightness(0)
-    saturate(100%)
-    invert(49%)
-    sepia(19%)
-    saturate(1100%)
-    hue-rotate(300deg)
-    brightness(94%)
-    contrast(85%) !important;
-}
-
-/* Compact decorative divider */
-
-.elara-sig .maddy-underline{
-  width:230px !important;
-  height:13px !important;
-  gap:8px !important;
-  margin:0 auto !important;
-}
-
-/* Slightly smaller star */
-
-.elara-sig .elara-sig-star{
-  width:11px !important;
-  height:11px !important;
-  flex:0 0 11px !important;
-}
-
-/* Bring icons closer to divider */
-
-.elara-sig .maddy-icons{
-  margin-top:-20px !important;
-  gap:14px !important;
-  padding:0 !important;
-}
-
-/* Remove unwanted spacing */
-
-.elara-sig .maddy-name{
-  margin:0 !important;
-  padding:0 !important;
-  line-height:0 !important;
-}
-
-.elara-sig .maddy-icons a.micon{
-  margin:0 !important;
-  padding:0 !important;
-  opacity:.75 !important;
 }
 
 /* Elara — Rose dagger */
