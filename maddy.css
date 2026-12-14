@@ -114,7 +114,7 @@
 
 .maddy-sig.elara-sig{
   --elara-sig-gold:218,195,160;
-  --elara-sig-wine:163,79,92;
+  --elara-sig-wine:133,77,88;
 
   width:360px !important;
   max-width:100% !important;
@@ -145,17 +145,17 @@
   padding:0 !important;
   border:0 !important;
 
-  /* Burgundy signature */
+/* Muted burgundy signature */
 
-  filter:
-    brightness(0)
-    saturate(100%)
-    invert(38%)
-    sepia(25%)
-    saturate(1550%)
-    hue-rotate(308deg)
-    brightness(93%)
-    contrast(90%) !important;
+filter:
+  brightness(0)
+  saturate(100%)
+  invert(32%)
+  sepia(22%)
+  saturate(1050%)
+  hue-rotate(300deg)
+  brightness(95%)
+  contrast(88%) !important;
 }
 
 /* =========================
