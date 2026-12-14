@@ -114,7 +114,7 @@
 
 .maddy-sig.elara-sig{
   --elara-sig-gold:218,195,160;
-  --elara-sig-wine:173,105,120;
+  --elara-sig-wine:163,79,92;
 
   width:360px !important;
   max-width:100% !important;
@@ -145,14 +145,16 @@
   padding:0 !important;
   border:0 !important;
 
+  /* Burgundy signature */
+
   filter:
     brightness(0)
     saturate(100%)
-    invert(53%)
-    sepia(22%)
-    saturate(1050%)
-    hue-rotate(300deg)
-    brightness(100%)
+    invert(38%)
+    sepia(25%)
+    saturate(1550%)
+    hue-rotate(308deg)
+    brightness(93%)
     contrast(90%) !important;
 }
 
@@ -171,7 +173,7 @@
   min-height:12px !important;
 
   gap:9px !important;
-  margin:-8px auto 8px !important;
+  margin:-8px auto 10px !important;
   padding:0 !important;
   background:none !important;
   line-height:0 !important;
@@ -274,20 +276,22 @@
   opacity:.75 !important;
 
   filter:
-  brightness(0)
-  saturate(100%)
-  invert(38%)
-  sepia(25%)
-  saturate(1550%)
-  hue-rotate(308deg)
-  brightness(93%)
-  contrast(90%) !important;
+    brightness(0)
+    saturate(100%)
+    invert(83%)
+    sepia(22%)
+    saturate(475%)
+    hue-rotate(349deg)
+    brightness(97%)
+    contrast(88%) !important;
 
   transition:
     opacity .2s ease,
     transform .2s ease,
     filter .2s ease !important;
 }
+
+/* Icon hover */
 
 .maddy-sig.elara-sig .maddy-icons a.micon:hover{
   opacity:1 !important;
